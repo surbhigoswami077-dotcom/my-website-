@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Forensic Ballistics</title>
+<style>
+body{
+font-family: Arial;
+background:#0f172a;
+color:white;
+text-align:center;
+padding:40px;
+}
+
+h1{
+color:#38bdf8;
+}
+
+.card{
+background:#1e293b;
+padding:20px;
+margin:20px;
+border-radius:10px;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Forensic Ballistics</h1>
+<p>Study of firearms, bullets and their role in criminal investigation.</p>
+
+<div class="card">
+<h2>What is Ballistics?</h2>
+<p>Ballistics is the science that studies the motion of bullets and projectiles.</p>
+</div>
+
+<div class="card">
+<h2>Types of Ballistics</h2>
+<p>1. Internal Ballistics<br>
+2. External Ballistics<br>
+3. Terminal Ballistics</p>
+</div>
+
+<div class="card">
+<h2>Use in Forensic Science</h2>
+<p>Ballistics helps investigators match bullets to firearms and solve crimes.</p>
+</div>
+
+</body>
+</html>
